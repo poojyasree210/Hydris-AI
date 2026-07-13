@@ -1,0 +1,27 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Database
+*.db
+
+# Uploads
+backend/uploads/
+
+# Node
+node_modules/
+.next/
+out/
+
+# Environment
+.env
+
+# ML Models
+*.pkl
+*.joblib
+*.h5
+*.pt
+
+# OS
+.DS_Store
